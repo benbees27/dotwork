@@ -1,0 +1,9 @@
+{
+  "name": "dotwork",
+  "version": "1.0.0",
+  "description": "Pixel-art sprite and animation editor in the browser, with its own GIF encoder",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test", "start": "python -m http.server 8800 --bind 127.0.0.1" },
+  "license": "MIT"
+}
